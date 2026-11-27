@@ -1,0 +1,112 @@
+{
+  "evenements": [
+    {
+      "id": "1",
+      "titre": "Soirée rumba au bord du fleuve",
+      "categorie": "Concert",
+      "jour": "Vendredi",
+      "heure": "20h",
+      "lieu": "Gombe",
+      "prix": 10000,
+      "description": "Un orchestre de rumba joue les grands classiques sur une terrasse face au fleuve Congo.",
+      "tags": [
+        "Rumba",
+        "Live"
+      ]
+    },
+    {
+      "id": "2",
+      "titre": "Derby de Kinshasa",
+      "categorie": "Sport",
+      "jour": "Samedi",
+      "heure": "15h30",
+      "lieu": "Stade des Martyrs",
+      "prix": 5000,
+      "description": "Le match le plus attendu de la saison, dans une ambiance de feu.",
+      "tags": [
+        "Football"
+      ]
+    },
+    {
+      "id": "3",
+      "titre": "Peintres de Kin",
+      "categorie": "Exposition",
+      "jour": "Samedi",
+      "heure": "10h",
+      "lieu": "Lingwala",
+      "prix": 0,
+      "description": "Une vingtaine de peintres kinois exposent leurs toiles et rencontrent le public.",
+      "tags": [
+        "Art",
+        "Famille"
+      ]
+    },
+    {
+      "id": "4",
+      "titre": "Plateau stand-up",
+      "categorie": "Humour",
+      "jour": "Dimanche",
+      "heure": "18h",
+      "lieu": "Limete",
+      "description": "Cinq humoristes, en lingala et en français, pour une soirée de rires.",
+      "tags": [
+        "Lingala",
+        "Français"
+      ]
+    },
+    {
+      "id": "5",
+      "titre": "Ndombolo Night",
+      "categorie": "Concert",
+      "jour": "Samedi",
+      "heure": "22h",
+      "lieu": "Bandal",
+      "prix": 15000,
+      "description": "Les DJ de la ville enchaînent les tubes jusqu'au bout de la nuit.",
+      "tags": [
+        "Danse",
+        "DJ"
+      ]
+    },
+    {
+      "id": "6",
+      "titre": "Tournoi de basket 3x3",
+      "categorie": "Sport",
+      "jour": "Dimanche",
+      "heure": "9h",
+      "lieu": "Kintambo",
+      "prix": 0,
+      "description": "Des équipes de quartier s'affrontent sur un terrain en plein air.",
+      "tags": [
+        "Basket",
+        "Quartier"
+      ]
+    },
+    {
+      "id": "7",
+      "titre": "Photographies du fleuve",
+      "categorie": "Exposition",
+      "jour": "Vendredi",
+      "heure": "14h",
+      "lieu": "Gombe",
+      "prix": 2000,
+      "description": "Une exposition de photos sur la vie le long du fleuve Congo.",
+      "tags": [
+        "Photo"
+      ]
+    },
+    {
+      "id": "8",
+      "titre": "Rire en famille",
+      "categorie": "Humour",
+      "jour": "Samedi",
+      "heure": "16h",
+      "lieu": "Ngaliema",
+      "prix": 3000,
+      "description": "Un spectacle d'humour pour petits et grands.",
+      "tags": [
+        "Famille"
+      ]
+    }
+  ]
+}
